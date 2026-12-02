@@ -1,0 +1,260 @@
+:root {
+
+    --primary-color: #FFFFFF;
+    --accent-color: #FF91AF;
+    --border-color: #9A86AB;
+    --reika-dialogue: #EFC3F5;
+
+    --hover-color: #FFD6E6;
+
+    --bottom-box: #B4A2C2;
+
+    --default-bg-color: #F5F7B3;
+
+    --mood-ambitious-color: #FF91AF;
+    --mood-awkward-color: #b6eeff;
+    --mood-insane-color: #202020;
+    --mood-obsessed-color: #fc5481;
+    --mood-pouty-color: #d4d4d4;
+    --mood-shy-color: #ffcdda;
+
+    --font-collection: monospace, "Rampart One", sans-serif;
+}
+
+.rampart-one-regular {
+  font-family: "Rampart One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100vh;
+    padding: 0;
+}
+
+body {
+    align-items: center;
+    background-color: var(--default-bg-color);
+    color: var(--accent-color);
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-collection);
+    margin: 0;
+    transition: 0.5s;
+}
+
+.mood-ambitious {
+    background-color: var(--mood-ambitious-color);
+}
+
+.mood-awkward {
+    background-color: var(--mood-awkward-color);
+}
+
+.mood-insane {
+    background-color: var(--mood-insane-color);
+}
+
+.mood-obsessed {
+    background-color: var(--mood-obsessed-color);
+}
+
+.mood-pouty {
+    background-color: var(--mood-pouty-color);
+}
+.mood-shy {
+    background-color: var(--mood-shy-color);
+}
+
+.start__screen {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100%;
+    padding: 16px;
+    position: absolute;
+}
+
+.start__screen h1 {
+    font-size: 8rem;
+    margin: 0;
+}
+
+.start__screen p {
+    max-width: 420px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+input,
+button {
+    font: inherit;
+    border: 0;
+    border-radius: 10px;
+    color: var(--accent-color);
+    padding: 12px 16px;
+}
+
+input {
+    margin-top: 16px;
+    width: 240px;
+    text-align: center;
+}
+
+input,
+::placeholder {
+    color: var(--accent-color)
+}
+
+.start__button {
+    background: var(--primary-color);
+    color: var(--accent-color);
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 12px;
+    transition: 0.5s;
+
+    &:hover {
+        background-color: var(--hover-color);
+    }
+
+}
+
+.game__screen {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 36px;
+}
+
+#avatar {
+    margin: auto;
+}
+
+#bottom-container {
+    margin-top: -30px;
+    max-width: 760px;
+    padding: 8px 0 16px;
+    width: 100%;
+}
+
+.dialogue__container {
+    align-items: center;
+    background-color: var(--bottom-box);
+    border: 1.95px solid var(--border-color);
+    border-radius: 15px;
+    padding: 14px 18px;
+}
+
+#choice {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.choice {
+    background: var(--primary-color);
+    color: var(--accent-color);
+    cursor: pointer;
+    font-weight: 300;
+    text-align: left;
+
+    &:hover {
+        background: var(--hover-color);
+    }
+}
+
+#player {
+    font-weight: 700;
+    color: var(--reika-dialogue);
+    margin-bottom: 6px;
+}
+
+#dialogue {
+    color: var(--primary-color);
+    white-space: pre-line;
+    line-height: 1.5;
+}
+
+.message__container {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#ending-title h2 {
+    margin: 0;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.footer {
+    bottom: 0;
+    font-family: var(--font-collection);
+    font-size: 0.8rem;
+    padding: 16px;
+    position: fixed;
+}
+
+.footer a {
+    text-decoration: none;
+    color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+
+    #start-screen h1 {
+        font-size: 6rem;
+    }
+    
+    #start-screen p {
+        max-width: 420px;
+        font-size: 0.9rem;
+        margin: 0;
+    }
+
+    #game-screen {
+        padding-top: 80px;
+    }
+        
+    input {
+        margin-top: 16px;
+        width: 240px;
+        text-align: center;
+    }
+
+    #reika {
+        height: 400px;
+    }
+
+    #bottom-container {
+        margin-top: -30px;
+        min-height: 130px;
+        padding: 12px;
+        width: 350px;
+    }
+
+    .choice {
+        align-self: center;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 12px;
+        font-size: 1rem;
+        width: 350px;
+    }
+
+    #ending-title {
+        font-size: 1rem;
+        max-width: 350px;
+        text-align: center;
+    }
+}

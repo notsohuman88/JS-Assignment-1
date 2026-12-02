@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>デート Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rampart+One&display=swap" rel="stylesheet">    <link rel="stylesheet" href="./styles/styles.css">
+    <script src="./scripts/script.js" defer></script>
+</head>
+<body id="body" class="body">
+    <section id="start-screen" class="start__screen">
+        <div id="start-title"></div>
+        <p>Reika Kurosawa is waiting for the date!</p>
+        <p>Say the right things to win her over.</p>
+        <input id="name-input" type="text" placeholder="Name goes here" maxlength="20">
+        <button id="start-button" class="start__button">Start!</button>
+    </section>
+    
+    <section id="game-screen" class="game__screen">
+        <div class="health__bar">
+            <div id="health-bar"></div>
+        </div>
+        <div id="avatar">
+            <img id="reika" src="./svg/DEFAULT.svg" alt="Reika" height="500px" width="auto">
+        </div>
+        <div id="bottom-container">
+            <div id="dialogue-container" class="dialogue__container">
+                <div id="player"></div>
+                <div id="dialogue"></div>
+            </div>
+            <div id="choice">
+                <button class="choice"></button>
+                <button class="choice"></button>
+            </div>
+            <div id="message-container" class="message__container">
+                <h2 id="ending-title"></h2>
+                <p id="ending-message"></p>
+                <button id="restart-button">Play again?</button>
+            </div>
+        </div>
+    </section>
+     <footer class="footer">
+            <a href="./index.html">&copy; デート By Fatima 2026</a>
+    </footer>
+</body>
+</html>
